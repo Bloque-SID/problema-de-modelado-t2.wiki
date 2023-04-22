@@ -4,7 +4,7 @@ Página de inicio del problema de modelado del grupo 2, conformado por:
 * David Valderrama Basante - A00372316
 
 En esta Wiki se presenta:
-i. [Descripción del problema y ejemplo](../Descripción-del-problema-y-ejemplo)
+i. [Descripción del problema y ejemplo](./Descripción-del-problema-y-ejemplo)
 ii. Modelos conceptuales
 iii. Formatos de entidades y atributos
 iv. Transformación del modelo
