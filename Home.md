@@ -5,7 +5,7 @@ Página de inicio del problema de modelado del grupo 2, conformado por:
 
 En esta Wiki se presenta:
 
-i. [Descripción del problema y ejemplo](./Descripción-del-problema-y-ejemplo)
+i. [Descripción del ejemplo](./Descripción-del-ejemplo)
 
 ii. [Modelos conceptuales](./Modelos-conceptuales)
 
