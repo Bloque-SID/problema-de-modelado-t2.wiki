@@ -21,6 +21,8 @@ CREATE TABLE Type(
     name VARCHAR(15) NOT NULL,
     PRIMARY KEY(ID)
 );</code></pre>
+* ObjectPk
+
 
 ## Paso 2
 Pasamos todas las entidades secundarias:
