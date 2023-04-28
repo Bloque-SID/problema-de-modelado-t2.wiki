@@ -1,4 +1,4 @@
-## Prompts de chatGPT
+## Para lluvia de ideas
 **Se le pidió a chatGPT:** puedes crear tres entidades con tres atributos de pokemon para utilizar en base de datos con la cuarta y quinta generación.
 
 **A lo cual nos respondió**
@@ -105,3 +105,22 @@ _Por supuesto, aquí te presento una posible relación 1:1 en la base de datos:_
 
 > _Relación con Pokémon: Un Entrenador puede tener muchos Pokémon, y un Pokémon puede pertenecer a un solo Entrenador. Por lo tanto, la relación entre Entrenador y Pokémon es de uno a muchos (1:N).
 En este caso, la relación entre Entrenador y Pokémon es de uno a muchos (1:N), lo cual significa que un Entrenador puede tener muchos Pokémon, pero cada Pokémon solo pertenece a un solo Entrenador. Esta relación es 1:1 en el sentido de que cada Pokémon solo pertenece a un solo Entrenador, pero un Entrenador puede tener muchos Pokémon._
+
+## Para generar inserts
+
+### ObjectPk
+Para la entidad **ObjectPk** se le pidió lo siguiente:
+> I have a entity called 'ObjectPk' that represents only the objects that the pokemon can get equipped not used, generate 50 inserts in sql language, for that table where its attribute are name and description, the name its the name of the object of max 15 characters and the desctiption is the description of the object effect on the pokemon, do it without use apostrophe, if a word have apostrophe skip it
+
+Como el limite de caracteres le impidio terminar los 50 inserts le dijimos:
+> Finish the remainig inserts for complete 50, remember avoid use apostrophe into the name and description
+
+Termino los 50 inserts que se pidieron e hizo más hasta que nuevamente no pudo continuar por caracteres, en total obtuvimos 53 inserts para esta tabla.
+
+### Type
+Para type como únicamente existen 18 tipos de los que puede ser un pokemon se le pidió que los hiciera con:
+> I have an entity called 'Type', generate 18 inserts in sql language, for the table type where its attribute is name and this are the types from pokemon
+
+### Trainer
+Se le escribió:
+> I have a entity called 'Trainer', generate 50 inserts in sql language, for that table where its attribute is name and this are the names of the trainer
