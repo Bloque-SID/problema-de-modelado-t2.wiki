@@ -1,3 +1,22 @@
+# **Documentación de entidades y variables base de datos de pokemon**
+
+## **Entities**
+
+
+| Name      | Definition                                                                  |   Type    |
+|-----------|-----------------------------------------------------------------------------|-----------|
+| Type      |a clasification that is asigned to a pokemon and a move based on elements or |Fundamental|
+
+
+|Name       |Definition                                |Type        |
+|-----------|------------------------------------------|------------|
+|  Pokedex  | A collection of pokemon breeds that exist|  Dependent |
+
+
+|Name  |Definition                                                                        |Type     |
+|------|----------------------------------------------------------------------------------|---------|
+|Region|This are places were pokemon live, each region has its own unique breed of pokemon|Secondary|
+
 ## **Atributes**
 
 | Entity | Type ||||
