@@ -72,6 +72,21 @@ Se le repitio el orden en que se recibieron los tipos para que supiera que los I
 
 Dos veces se le dijo que continuara para tener una variedad de pokemon amplia, al final se obtuvieron 80 Inserts
 
+
+### Have type
+Para estos inserts se le mostró como estaban acomodados los tipos en la tabla con sus ID y se le puso:
+>I have a table called 'HaveType' each HaveType have the next attributes:
+>-pokemon_pokedex_no, that is the ID of the pokemon in the Pokedex table, foreign key 
+>-type, the ID of the type related with the pokemon, foreign key
+>A HaveType row can be readed as, the pokemon of ID 'X' is type ID 'Y'
+>You will use the types ID that I give you before and you are going to generate Inserts in SQL for the pokemons that I give you like Inserts
+
+Luego se le pasaron los inserts usados en Pokedex y obtuvimos los inserts para cada entrada de la Pokedex
+
+### Pokemon
+
+
+
 <html>
 <body>
 <!--StartFragment-->
