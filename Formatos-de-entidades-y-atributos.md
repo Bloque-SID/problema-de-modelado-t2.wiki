@@ -89,3 +89,18 @@
 | trainer_ID | Identifier of the trainer in the database | A value created with randomized generated | **x** | **x** |
 | trainer_name | Name that identifies the trainer | A _String_ with a maximum value of 50 characters |  | **x** |
 | trainer_pokemons | The pokemon that each trainer has | set of pokemon |  |  |
+
+| Entity | Move ||||
+|---|---|---|----|---|
+|Name|Definition|Domain|is primary?|is unique?|
+| ID | Identifier of a move in the database | A consecutive value into the interger numbers | X | X |
+| name | The name of the move that the pokemons can use| Set of move|  |  |
+| power | A number that represents the power of the move| A number between 0 and 250|  |  |
+| accuracy | A number that represerns the chances that the pokemon has to hit | A number between 1 and 100|  |  |
+
+| Entity | Move ||||
+|---|---|---|----|---|
+|Name|Definition|Domain|is primary?|is unique?|
+| ID | Identifier of an object in the database | A consecutive value into the interger numbers | X | X |
+| name | The name of the object that the pokemons can get equipped| Set of move|  |  |
+| description | A short text that explain the effect of the object in the pokemon| A text with max 100 characters|  |  |
