@@ -29,6 +29,25 @@
 |------|-----------|------|
 | Trainer | The trainer is the one who cares for and captures the pokemon | Fundamental |
 
+| Name| Definition| Type|
+|-|-|-|
+|Move|The moves that can use the pokemon in combat|Dependent|
+
+
+| Name| Definition| Type|
+|-----------|-----------------------------------------------------------------------------|-----------|
+| HaveType|Represents the relation between a Pokemon breed into the Pokedex and the type or types that its have |Associative |
+
+
+|Name       |Definition                                |Type        |
+|-----------|------------------------------------------|------------|
+|  BattleSet  | Represent the association between a Pokemon, the four moves that it uses and the object that have |  Associative  |
+
+
+|Name|Definition|Type|
+|------|----------------------------------------------------------------------------------|---------|
+|ObjectPk|This are items that the pokemon can carry to improve their combat performance|Fundamental|
+
 ## **Atributes**
 
 | Entity | Type ||||
