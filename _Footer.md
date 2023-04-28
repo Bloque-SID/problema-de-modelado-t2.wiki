@@ -57,7 +57,7 @@
 | pokemon_nickname | Name that identifies the Pokémon | set of pokemon | | |
 | pokemon_move | movement that the pokemon has | set of move | | |
 
-|Entidad: weaknesses and strengths||||
+| Entity | weaknesses and strengths||||
 |---|---|---|---|
 | Name | Definition | Domain | Is primary? | Is unique? |
 | ws_ID | Identifier of the strengths and weaknesses of the _type_ in the database | set of weaknesses and strengths | **x** | **x** |
