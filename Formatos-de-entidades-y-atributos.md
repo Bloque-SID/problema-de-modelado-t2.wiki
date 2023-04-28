@@ -17,8 +17,6 @@
 |------|----------------------------------------------------------------------------------|---------|
 |Region|This are places were pokemon live, each region has its own unique breed of pokemon|Secondary|
 
-**Atributos**
-
 | Name | Definition | Type |
 |--------|------------|------|
 | Pokemon | Pokemons are creatures of all shapes and sizes that live in the wild or with humans | Fundamental |
@@ -26,6 +24,10 @@
 | Name | Definition | Type |
 |------|-----------|------|
 | Weaknesses and strengths | These are the weaknesses and strengths that each pokemon has for each type | Secundary |
+
+| Name | Definition | Type |
+|------|-----------|------|
+| Trainer | The trainer is the one who cares for and captures the pokemon | Fundamental |
 
 ## **Atributes**
 
@@ -57,12 +59,16 @@
 | pokemon_nickname | Name that identifies the Pokémon | set of pokemon | | |
 | pokemon_move | movement that the pokemon has | set of move | | |
 
-| Entity | weaknesses and strengths||||
+| Entity | Weaknesses and Strengths||||
 |---|---|---|---|---|
 | Name | Definition | Domain | Is primary? | Is unique? |
 | ws_ID | Identifier of the strengths and weaknesses of the _type_ in the database | set of weaknesses and strengths | **x** | **x** |
 | damage_multiplicator_to | Critical damage identifier of the pokemon's type against other types | set of types |  |  |
-| damage_multiplicator_from | Critical damage identifier of other types against the pokemon type | set of types |  |
+| damage_multiplicator_from | Critical damage identifier of other types against the pokemon type | set of types |  |  |
 
-
-
+| Entity | Trainer||||
+|---|---|---|---|---|
+| Name | Definition | Domain | Is primary? | Is unique? |
+| trainer_ID | Identifier of the trainer in the database | A value created with randomized generated | **x** | **x** |
+| trainer_name | Name that identifies the trainer | A _String_ with a maximum value of 50 characters |  | **x** |
+| trainer_pokemons | The pokemon that each trainer has | set of pokemon |  |  |
