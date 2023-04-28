@@ -39,4 +39,23 @@ Así termino de generar las 50 entradas necesitadas para entrenadores.
 > I have a table named 'Region' generate 8 inserts for the table region, where its attribute is name, and this is taken from the regions in pokemon
 Solo se le pidieron 8 porque son las regiones existentes en juegos de pokemon hasta el año 2021 que es hasta donde llega la información que dispone ChatGPT.
 
-### a 
+### Weaknesses and Strenghts
+Aqui como se usan llaves foraneas necesitamos darle contexto de las tabals a ChatGPT:
+>Now I put the last answer code in my database, that means that I have in my table 'Type' the 18 types, also when I put it in the table each type was assigned a number from 1 to 18 consecutive, thats is the ID of the row. Example, the type with name 'Normal' have the ID '1' and the type with name 'Fairy' have the ID '18' .
+Also I have an entity called 'Weaknesses_and_Strengths' that represents the relation between two types, the attributes of this table are 'type_main' that its a foreign key from type that represents the main type of the relation,  'type_related' that is the type with wich we associate the main type, now we have the 'damage_mult_to' this is the damage multiplier applied when a pokemon of the main type hits other of the related type, and the last attribute is  'damage_mult_from' this is the damage multiplier applied when a pokemon of the related type hits other of the main type. The multipliers are floar numbers with precision 2 and between 0 and 2.
+
+### Move
+Se le repitio el orden en que se recibieron los tipos para que supiera que los ID eran consecutivos y cuales era cada tipo y se pidio:
+>I have a table Move that represents the move of the pokemons, the attributes of Move are:
+>
+>-name, the name of the move
+>
+>-power, an integer between 0 and 200, get it from the real pokemon moves
+>
+>-accuracy, an integer between 0 and 100, get it from the real pokemon moves
+>
+>-type, a foreign key, here you put the ID of the type of the move
+>
+>Generate 50 Inserts in SQL language for Move table
+
+### Pokedex
