@@ -61,8 +61,8 @@
 |---|---|---|---|---|
 | Name | Definition | Domain | Is primary? | Is unique? |
 | ws_ID | Identifier of the strengths and weaknesses of the _type_ in the database | set of weaknesses and strengths | **x** | **x** |
-| damage_multiplicator_to | Critical damage identifier of the pokemon's type against other types | set of weaknesses |  |  |
-| damage_multiplicator_from | Critical damage identifier of other types against the pokemon type | set of strengths |  |
+| damage_multiplicator_to | Critical damage identifier of the pokemon's type against other types | set of types |  |  |
+| damage_multiplicator_from | Critical damage identifier of other types against the pokemon type | set of types |  |
 
 
 
