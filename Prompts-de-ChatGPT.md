@@ -84,36 +84,16 @@ Para estos inserts se le mostró como estaban acomodados los tipos en la tabla c
 Luego se le pasaron los inserts usados en Pokedex y obtuvimos los inserts para cada entrada de la Pokedex
 
 ### Pokemon
+Se le recordo la lista entre los que estan los valores de ID de la tabla Pokedex
+> Remember this list of numbers as PokedexID:3, 45, 53, 69, 84, 97, 111, 120, 133, 148, 161, 178, 183, 194, 208, 221, 234, 249, 262, 277, 292, 304, 318, 332, 345, 359, 376, 389, 397, 411, 425, 440, 460, 390, 421, 441, 443, 444, 445, 403, 404, 405, 406, 407, 424, 408, 409, 417, 416, 413, 414,387, 388, 391, 392, 393, 394, 395, 396, 398, 399, 494, 518, 551, 641, 650, 678, 701, 719, 722, 748, 765, 789, 803, 821, 839, 863
 
+Luego se le pidio:
+>I have a table called 'Pokemon' this table have the next attributes:
+>-nickname, a short nickname for the pokemon not a pokemon name
+>-trainer, an integer between 1 and 50
+>-pokedex_entry, an integer into the list PokedexID that I give you before
+>Generate 50 Inserts in SQL for Pokemon table
 
-
-<html>
-<body>
-<!--StartFragment-->
-
-ID | NAME
--- | --
-1 | Normal
-2 | Fighting
-3 | Flying
-4 | Poison
-5 | Ground
-6 | Rock
-7 | Bug
-8 | Ghost
-9 | Steel
-10 | Fire
-11 | Water
-12 | Grass
-13 | Electric
-14 | Psychic
-15 | Ice
-16 | Dragon
-17 | Dark
-18 | Fairy
-
-<!--EndFragment-->
-</body>
-</html>
+### Battle set
 
 https://docs.google.com/document/d/15-h6bzwicpl3fa1WZCeq9N0sDEsCrJGUE10fA0NUuEk/edit?usp=sharing
