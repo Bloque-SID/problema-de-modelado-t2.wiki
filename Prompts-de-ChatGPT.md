@@ -107,5 +107,3 @@ Se le mostró a ChatGPT como debían ser los *inserts* de la tabla _BattleSet_ p
 >Por supuesto, aquí te dejo otra combinación de inserts con datos distintos para la tabla BattleSet:
 
 Este proceso se repitió hasta que ChatGPT nos diera los 50 inserts que se necesitan para la tabla _BattleSet_.
-
-https://docs.google.com/document/d/15-h6bzwicpl3fa1WZCeq9N0sDEsCrJGUE10fA0NUuEk/edit?usp=sharing
