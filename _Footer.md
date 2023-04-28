@@ -17,6 +17,16 @@
 |------|----------------------------------------------------------------------------------|---------|
 |Region|This are places were pokemon live, each region has its own unique breed of pokemon|Secondary|
 
+**Atributos**
+
+| Name | Definition | Type |
+|--------|------------|------|
+| Pokemon | Pokemons are creatures of all shapes and sizes that live in the wild or with humans | Fundamental |
+
+| Name | Definition | Type |
+|------|-----------|------|
+| Weaknesses and strengths | These are the weaknesses and strengths that each pokemon has for each type | Secundary |
+
 ## **Atributes**
 
 | Entity | Type ||||
@@ -39,3 +49,20 @@
 |Name|Definition|Domain|is primary?|is unique?|
 | region_ID | Identifier of a pokedex in the database | a value created between 1 and 9, which is the maximum number of region that exist in pokemon| X | X |
 | region_name |Name that identifies the region| set of regions|  |  |
+
+| Entity | Pokemon ||||
+|---|---|---|---|
+| Name | Definition | Domain | Is primary? | Is unique? |
+| pokemon_ID | Pokémon identifier in the database | A value between 0 and 1008, which is the maximum number of pokemon that exist | **x** | **x** |
+| pokemon_nickname | Name that identifies the Pokémon | set of pokemon | | |
+| pokemon_move | movement that the pokemon has | set of move | | |
+
+|Entidad: weaknesses and strengths||||
+|---|---|---|---|
+| Name | Definition | Domain | Is primary? | Is unique? |
+| ws_ID | Identifier of the strengths and weaknesses of the _type_ in the database | set of weaknesses and strengths | **x** | **x** |
+| damage_multiplicator_to | Critical damage identifier of the pokemon's type against other types | set of weaknesses |  |  |
+| damage_multiplicator_from | Critical damage identifier of other types against the pokemon type | set of strengths |  |
+
+
+
