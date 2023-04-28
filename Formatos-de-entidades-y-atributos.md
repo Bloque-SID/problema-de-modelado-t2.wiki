@@ -2,16 +2,16 @@
 
 ## **Entities**
 
-
+\begin{center}
 | Name      | Definition                                                                  |   Type    |
 |-----------|-----------------------------------------------------------------------------|-----------|
 | Type      |a clasification that is asigned to a pokemon and a move based on elements or |Fundamental|
-
-
+\end{center}
+\begin{center}
 |Name       |Definition                                |Type        |
 |-----------|------------------------------------------|------------|
 |  Pokedex  | A collection of pokemon breeds that exist|  Dependent |
-
+\end{center}
 
 |Name  |Definition                                                                        |Type     |
 |------|----------------------------------------------------------------------------------|---------|
