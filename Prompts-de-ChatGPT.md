@@ -59,3 +59,15 @@ Se le repitio el orden en que se recibieron los tipos para que supiera que los I
 >Generate 50 Inserts in SQL language for Move table
 
 ### Pokedex
+
+>Also I have a table called 'Pokedex' its attributes are:
+>
+>-ID, is the pokedex number of the pokemon, get it from real pokedex data
+>
+>-name, the name of the pokemon, get it from real pokedex data
+>
+>-region, the ID of the region where the pokemon live, get it from real pokedex data
+>
+>Code inserts for Pokedex aleatory, not necesary consecutive pokemons  
+
+Dos veces se le dijo que continuara para tener una variedad de pokemon amplia, al final se obtuvieron 80 Inserts
